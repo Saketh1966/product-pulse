@@ -1,0 +1,2 @@
+# Product Requirements Document (PRD) — ProductPulse
+AI-native Product Management & Product Analytics platform combining funnel & cohort retention analytics, statistical A/B test evaluation & power calculation, RICE prioritization, customer feedback clustering, PRD generation, roadmap tracking, and an AI strategy assistant. All pre-loaded user events and feedback items are explicitly labeled synthetic demonstration data.
